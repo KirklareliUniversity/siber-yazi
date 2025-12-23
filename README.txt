@@ -13,4 +13,7 @@ oluşturulan veri tabanına tıklayıp üst menüden İçe Aktar (Import) sayfas
 klasör içinde bulunan .sql uzantılı dosyayı seçin ve sayfanın altındaki Git (Go) butonuna basarak tabloları içeri aktarınız.
 
 
+
 sqli_sunum dosyası slayt formunda olup derste açtığım sunudur. siber.yazı özete çekilmemiş karışık haldeki düz yazı sunusudur.
+
+- Bayram Bora Kabataş
